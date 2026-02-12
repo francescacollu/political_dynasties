@@ -1,0 +1,541 @@
+name,chamber,constituency,wiki_slug,qid
+Mike Johnson,House,Speaker of the House,Mike_Johnson,Q19880665
+Steve Scalise,House,House Majority LeaderChair of theHouse Republican Steering Committee,Steve_Scalise,Q1857141
+Tom Emmer,House,House Majority Whip,Tom_Emmer,Q7815723
+Lisa McClain,House,Chair of theHouse Republican Conference,Lisa_McClain,Q102184540
+Richard Hudson,House,Chair of theNational Republican Congressional Committee,Richard_Hudson_(American_politician),Q3956999
+Kevin Hern,House,Chair of theHouse Republican Policy Committee,Kevin_Hern,Q58333614
+Blake Moore,House,Vice Chair of theHouse Republican Conference,Blake_Moore,Q101196971
+Erin Houchin,House,Secretary of theHouse Republican Conference,Erin_Houchin,Q20676994
+Guy Reschenthaler,House,House Republican Chief Deputy Whip,Guy_Reschenthaler,Q22096097
+Elise Stefanik,House,Chair of House Republican Leadership,Elise_Stefanik,Q18211057
+Riley Moore,House,House Republican Elected Leadership Committee Freshman Representative,Riley_Moore,Q93769958
+Hakeem Jeffries,House,House Minority Leader,Hakeem_Jeffries,Q5640425
+Katherine Clark,House,House Minority Whip,Katherine_Clark,Q6376330
+Pete Aguilar,House,Chair of theHouse Democratic Caucus,Pete_Aguilar,Q7171821
+Joe Neguse,House,House Democratic Assistant Leader,Joe_Neguse,Q57242006
+Ted Lieu,House,Vice Chair of theHouse Democratic Caucus,Ted_Lieu,Q7693450
+Suzan DelBene,House,Chair of theDemocratic Congressional Campaign Committee,Suzan_DelBene,Q2091892
+Debbie Dingell,House,Chair of the House Democratic Policy and Communications Committee,Debbie_Dingell,Q5248232
+Maxwell Frost,House,Co-Chairs of the House Democratic Policy and Communications Committee,Maxwell_Frost,Q113587724
+Susie Lee,House,House Democratic Battleground Leadership Representative,Susie_Lee,Q58333611
+Luz Rivas,House,House Democratic Freshman Class Leadership Representative,Luz_Rivas,Q54861699
+Barry Moore,House,Alabama 1,Barry_Moore_(American_politician),Q63198048
+Shomari Figures,House,Alabama 2,Shomari_Figures,Q129431158
+Mike Rogers,House,Alabama 3,Mike_Rogers_(Alabama_politician),Q693238
+Robert Aderholt,House,Alabama 4,Robert_Aderholt,Q672671
+Dale Strong,House,Alabama 5,Dale_Strong,Q115137374
+Terri Sewell,House,Alabama 7,Terri_Sewell,Q461621
+Nick Begich III,House,Alaska at-large,Nick_Begich_III,Q113676482
+David Schweikert,House,Arizona 1,David_Schweikert,Q1176561
+Eli Crane,House,Arizona 2,Eli_Crane,Q115155633
+Yassamin Ansari,House,Arizona 3,Yassamin_Ansari,Q122226202
+Greg Stanton,House,Arizona 4,Greg_Stanton,Q5606289
+Andy Biggs,House,Arizona 5,Andy_Biggs,Q16199304
+Juan Ciscomani,House,Arizona 6,Juan_Ciscomani,Q115220916
+Adelita Grijalva,House,Arizona 7,Adelita_Grijalva,Q134612342
+Abraham Hamadeh,House,Arizona 8,Abraham_Hamadeh,Q124307977
+Paul Gosar,House,Arizona 9,Paul_Gosar,Q2059832
+Rick Crawford,House,Arkansas 1,Rick_Crawford_(politician),Q2151554
+French Hill,House,Arkansas 2,French_Hill_(politician),Q18631366
+Steve Womack,House,Arkansas 3,Steve_Womack,Q1029527
+Bruce Westerman,House,Arkansas 4,Bruce_Westerman,Q16197421
+Jared Huffman,House,California 2,Jared_Huffman,Q3276717
+Kevin Kiley,House,California 3,Kevin_Kiley_(politician),Q27987136
+Tom McClintock,House,California 5,Tom_McClintock,Q535887
+Ami Bera,House,California 6,Ami_Bera,Q3389105
+Doris Matsui,House,California 7,Doris_Matsui,Q399561
+John Garamendi,House,California 8,John_Garamendi,Q1340268
+Josh Harder,House,California 9,Josh_Harder,Q58494468
+Mark DeSaulnier,House,California 10,Mark_DeSaulnier,Q6767311
+Nancy Pelosi,House,California 11,Nancy_Pelosi,Q170581
+Lateefah Simon,House,California 12,Lateefah_Simon,Q6495426
+Adam Gray,House,California 13,Adam_Gray,Q3000097
+Eric Swalwell,House,California 14,Eric_Swalwell,Q3466996
+Kevin Mullin,House,California 15,Kevin_Mullin,Q6397046
+Sam Liccardo,House,California 16,Sam_Liccardo,Q16731481
+Ro Khanna,House,California 17,Ro_Khanna,Q7339221
+Zoe Lofgren,House,California 18,Zoe_Lofgren,Q218217
+Jimmy Panetta,House,California 19,Jimmy_Panetta,Q27733776
+Vince Fong,House,California 20,Vince_Fong,Q27916201
+Jim Costa,House,California 21,Jim_Costa,Q675869
+David Valadao,House,California 22,David_Valadao,Q3528567
+Jay Obernolte,House,California 23,Jay_Obernolte,Q16849797
+Salud Carbajal,House,California 24,Salud_Carbajal,Q27805429
+Raul Ruiz,House,California 25,Raul_Ruiz_(politician),Q3701994
+Julia Brownley,House,California 26,Julia_Brownley,Q3577073
+George Whitesides,House,California 27,George_T._Whitesides,Q3511804
+Judy Chu,House,California 28,Judy_Chu,Q460035
+Laura Friedman,House,California 30,Laura_Friedman,Q6498920
+Gil Cisneros,House,California 31,Gil_Cisneros,Q54958760
+Brad Sherman,House,California 32,Brad_Sherman,Q672919
+Jimmy Gomez,House,California 34,Jimmy_Gomez,Q6200205
+Norma Torres,House,California 35,Norma_Torres,Q3343727
+Sydney Kamlager-Dove,House,California 37,Sydney_Kamlager-Dove,Q20177418
+Mark Takano,House,California 39,Mark_Takano,Q399593
+Young Kim,House,California 40,Young_Kim,Q19662859
+Ken Calvert,House,California 41,Ken_Calvert,Q538978
+Maxine Waters,House,California 43,Maxine_Waters,Q461727
+Derek Tran,House,California 45,Derek_Tran,Q131339671
+Lou Correa,House,California 46,Lou_Correa,Q6685454
+Dave Min,House,California 47,Dave_Min,Q31213321
+Darrell Issa,House,California 48,Darrell_Issa,Q1166592
+Mike Levin,House,California 49,Mike_Levin,Q55424854
+Scott Peters,House,California 50,Scott_Peters_(politician),Q3791514
+Sara Jacobs,House,California 51,Sara_Jacobs,Q50825637
+Juan Vargas,House,California 52,Juan_Vargas,Q3791701
+Diana DeGette,House,Colorado 1,Diana_DeGette,Q437159
+Lauren Boebert,House,Colorado 4,Lauren_Boebert,Q96761544
+Jeff Crank,House,Colorado 5,Jeff_Crank,Q27663361
+Jason Crow,House,Colorado 6,Jason_Crow,Q58323071
+Brittany Pettersen,House,Colorado 7,Brittany_Pettersen,Q16734469
+Gabe Evans,House,Colorado 8,Gabe_Evans,Q115458993
+John B. Larson,House,Connecticut 1,John_B._Larson,Q357832
+Joe Courtney,House,Connecticut 2,Joe_Courtney_(politician),Q434470
+Rosa DeLauro,House,Connecticut 3,Rosa_DeLauro,Q434952
+Jim Himes,House,Connecticut 4,Jim_Himes,Q1689111
+Jahana Hayes,House,Connecticut 5,Jahana_Hayes,Q24951316
+Sarah McBride,House,Delaware at-large,Sarah_McBride,Q17011236
+Jimmy Patronis,House,Florida 1,Jimmy_Patronis,Q6201036
+Neal Dunn,House,Florida 2,Neal_Dunn,Q27733851
+Kat Cammack,House,Florida 3,Kat_Cammack,Q98523243
+Aaron Bean,House,Florida 4,Aaron_Bean,Q4661833
+John Rutherford,House,Florida 5,John_Rutherford_(Florida_politician),Q6256043
+Randy Fine,House,Florida 6,Randy_Fine,Q59240328
+Cory Mills,House,Florida 7,Cory_Mills,Q115137377
+Mike Haridopolos,House,Florida 8,Mike_Haridopolos,Q6847137
+Darren Soto,House,Florida 9,Darren_Soto,Q5225162
+Daniel Webster,House,Florida 11,Daniel_Webster_(Florida_politician),Q1163099
+Gus Bilirakis,House,Florida 12,Gus_Bilirakis,Q1555314
+Anna Paulina Luna,House,Florida 13,Anna_Paulina_Luna,Q112805534
+Kathy Castor,House,Florida 14,Kathy_Castor,Q458492
+Laurel Lee,House,Florida 15,Laurel_Lee,Q61483038
+Vern Buchanan,House,Florida 16,Vern_Buchanan,Q2517229
+Greg Steube,House,Florida 17,Greg_Steube,Q5606295
+Scott Franklin,House,Florida 18,Scott_Franklin_(politician),Q101198561
+Byron Donalds,House,Florida 19,Byron_Donalds,Q59726216
+Sheila Cherfilus-McCormick,House,Florida 20,Sheila_Cherfilus-McCormick,Q109560948
+Brian Mast,House,Florida 21,Brian_Mast,Q27733854
+Lois Frankel,House,Florida 22,Lois_Frankel,Q3182451
+Jared Moskowitz,House,Florida 23,Jared_Moskowitz,Q16221073
+Frederica Wilson,House,Florida 24,Frederica_Wilson,Q461504
+Debbie Wasserman Schultz,House,Florida 25,Debbie_Wasserman_Schultz,Q50104
+Buddy Carter,House,Georgia 1,Buddy_Carter,Q16240994
+Sanford Bishop,House,Georgia 2,Sanford_Bishop,Q983428
+Brian Jack,House,Georgia 3,Brian_Jack,Q86493775
+Hank Johnson,House,Georgia 4,Hank_Johnson,Q983537
+Nikema Williams,House,Georgia 5,Nikema_Williams,Q56486570
+Lucy McBath,House,Georgia 6,Lucy_McBath,Q54358424
+Rich McCormick,House,Georgia 7,Rich_McCormick,Q115474083
+Andrew Clyde,House,Georgia 9,Andrew_Clyde,Q102277679
+Mike Collins,House,Georgia 10,Mike_Collins_(politician),Q115806750
+Barry Loudermilk,House,Georgia 11,Barry_Loudermilk,Q16731643
+Rick Allen,House,Georgia 12,Rick_Allen_(politician),Q18683976
+David Scott,House,Georgia 13,David_Scott_(Georgia_politician),Q132071
+Ed Case,House,Hawaii 1,Ed_Case,Q597613
+Jill Tokuda,House,Hawaii 2,Jill_Tokuda,Q13562293
+Russ Fulcher,House,Idaho 1,Russ_Fulcher,Q7381134
+Mike Simpson,House,Idaho 2,Mike_Simpson,Q549521
+Jonathan Jackson,House,Illinois 1,Jonathan_Jackson_(Illinois_politician),Q6273473
+Robin Kelly,House,Illinois 2,Robin_Kelly,Q3437091
+Delia Ramirez,House,Illinois 3,Delia_Ramirez,Q58416610
+Mike Quigley,House,Illinois 5,Mike_Quigley,Q465767
+Sean Casten,House,Illinois 6,Sean_Casten,Q55386655
+Danny Davis,House,Illinois 7,Danny_Davis_(Illinois_politician),Q1164657
+Raja Krishnamoorthi,House,Illinois 8,Raja_Krishnamoorthi,Q7285471
+Jan Schakowsky,House,Illinois 9,Jan_Schakowsky,Q440885
+Brad Schneider,House,Illinois 10,Brad_Schneider,Q2923426
+Bill Foster,House,Illinois 11,Bill_Foster_(politician),Q2903389
+Mike Bost,House,Illinois 12,Mike_Bost,Q6846090
+Nikki Budzinski,House,Illinois 13,Nikki_Budzinski,Q111342337
+Lauren Underwood,House,Illinois 14,Lauren_Underwood,Q48471874
+Mary Miller,House,Illinois 15,Mary_Miller_(politician),Q101204553
+Darin LaHood,House,Illinois 16,Darin_LaHood,Q5222780
+Eric Sorensen,House,Illinois 17,Eric_Sorensen_(politician),Q115182513
+Frank J. Mrvan,House,Indiana 1,Frank_J._Mrvan,Q96077897
+Rudy Yakym,House,Indiana 2,Rudy_Yakym,Q115137719
+Marlin Stutzman,House,Indiana 3,Marlin_Stutzman,Q1902106
+Victoria Spartz,House,Indiana 5,Victoria_Spartz,Q44059867
+Jefferson Shreve,House,Indiana 6,Jefferson_Shreve,Q130979817
+Mark Messmer,House,Indiana 8,Mark_Messmer,Q6768869
+Mariannette Miller-Meeks,House,Iowa 1,Mariannette_Miller-Meeks,Q58495662
+Ashley Hinson,House,Iowa 2,Ashley_Hinson,Q60713905
+Zach Nunn,House,Iowa 3,Zach_Nunn,Q84719792
+Randy Feenstra,House,Iowa 4,Randy_Feenstra,Q7292187
+Tracey Mann,House,Kansas 1,Tracey_Mann,Q48767554
+Derek Schmidt,House,Kansas 2,Derek_Schmidt,Q5262335
+Sharice Davids,House,Kansas 3,Sharice_Davids,Q58322868
+Ron Estes,House,Kansas 4,Ron_Estes,Q7363747
+James Comer,House,Kentucky 1,James_Comer,Q6131602
+Brett Guthrie,House,Kentucky 2,Brett_Guthrie,Q910794
+Morgan McGarvey,House,Kentucky 3,Morgan_McGarvey,Q16732298
+Thomas Massie,House,Kentucky 4,Thomas_Massie,Q2426031
+Hal Rogers,House,Kentucky 5,Hal_Rogers,Q547153
+Andy Barr,House,Kentucky 6,Andy_Barr,Q3828645
+Troy Carter,House,Louisiana 2,Troy_Carter_(politician),Q7846787
+Clay Higgins,House,Louisiana 3,Clay_Higgins,Q25849505
+Julia Letlow,House,Louisiana 5,Julia_Letlow,Q106089241
+Cleo Fields,House,Louisiana 6,Cleo_Fields,Q1100451
+Chellie Pingree,House,Maine 1,Chellie_Pingree,Q457243
+Jared Golden,House,Maine 2,Jared_Golden,Q41694157
+Andy Harris,House,Maryland 1,Andy_Harris_(politician),Q506639
+Johnny Olszewski,House,Maryland 2,Johnny_Olszewski,Q6217866
+Sarah Elfreth,House,Maryland 3,Sarah_Elfreth,Q61970401
+Glenn Ivey,House,Maryland 4,Glenn_Ivey,Q22004572
+Steny Hoyer,House,Maryland 5,Steny_Hoyer,Q516515
+April McClain Delaney,House,Maryland 6,April_McClain_Delaney,Q125935301
+Kweisi Mfume,House,Maryland 7,Kweisi_Mfume,Q519504
+Jamie Raskin,House,Maryland 8,Jamie_Raskin,Q640835
+Richard Neal,House,Massachusetts 1,Richard_Neal,Q1464697
+Jim McGovern,House,Massachusetts 2,Jim_McGovern_(American_politician),Q1337459
+Lori Trahan,House,Massachusetts 3,Lori_Trahan,Q56486676
+Jake Auchincloss,House,Massachusetts 4,Jake_Auchincloss,Q101196632
+Seth Moulton,House,Massachusetts 6,Seth_Moulton,Q18045052
+Ayanna Pressley,House,Massachusetts 7,Ayanna_Pressley,Q13562359
+Stephen Lynch,House,Massachusetts 8,Stephen_Lynch_(politician),Q2344921
+Bill Keating,House,Massachusetts 9,Bill_Keating,Q775412
+Jack Bergman,House,Michigan 1,Jack_Bergman,Q6262116
+John Moolenaar,House,Michigan 2,John_Moolenaar,Q16194212
+Hillary Scholten,House,Michigan 3,Hillary_Scholten,Q115137368
+Bill Huizenga,House,Michigan 4,Bill_Huizenga,Q862199
+Tim Walberg,House,Michigan 5,Tim_Walberg,Q978618
+Tom Barrett,House,Michigan 7,Tom_Barrett_(Michigan_politician),Q18684588
+Kristen McDonald Rivet,House,Michigan 8,Kristen_McDonald_Rivet,Q115227000
+John James,House,Michigan 10,John_James_(Michigan_politician),Q56027187
+Haley Stevens,House,Michigan 11,Haley_Stevens,Q58322563
+Rashida Tlaib,House,Michigan 12,Rashida_Tlaib,Q7294939
+Shri Thanedar,House,Michigan 13,Shri_Thanedar,Q7503912
+Brad Finstad,House,Minnesota 1,Brad_Finstad,Q111159803
+Angie Craig,House,Minnesota 2,Angie_Craig,Q58324174
+Kelly Morrison,House,Minnesota 3,Kelly_Morrison,Q58416636
+Betty McCollum,House,Minnesota 4,Betty_McCollum,Q434893
+Ilhan Omar,House,Minnesota 5,Ilhan_Omar,Q26436159
+Michelle Fischbach,House,Minnesota 7,Michelle_Fischbach,Q6837025
+Pete Stauber,House,Minnesota 8,Pete_Stauber,Q55955746
+Trent Kelly,House,Mississippi 1,Trent_Kelly,Q20204915
+Bennie Thompson,House,Mississippi 2,Bennie_Thompson,Q817877
+Michael Guest,House,Mississippi 3,Michael_Guest_(politician),Q60428645
+Mike Ezell,House,Mississippi 4,Mike_Ezell,Q115137554
+Wesley Bell,House,Missouri 1,Wesley_Bell,Q23806350
+Ann Wagner,House,Missouri 2,Ann_Wagner,Q3917251
+Bob Onder,House,Missouri 3,Bob_Onder,Q27064117
+Emanuel Cleaver,House,Missouri 5,Emanuel_Cleaver,Q1334654
+Sam Graves,House,Missouri 6,Sam_Graves,Q465638
+Eric Burlison,House,Missouri 7,Eric_Burlison,Q5386212
+Jason Smith,House,Missouri 8,Jason_Smith_(American_politician),Q6163589
+Ryan Zinke,House,Montana 1,Ryan_Zinke,Q7384672
+Troy Downing,House,Montana 2,Troy_Downing,Q103158011
+Mike Flood,House,Nebraska 1,Mike_Flood_(politician),Q6846855
+Don Bacon,House,Nebraska 2,Don_Bacon,Q19757583
+Adrian Smith,House,Nebraska 3,Adrian_Smith_(politician),Q373443
+Dina Titus,House,Nevada 1,Dina_Titus,Q524440
+Mark Amodei,House,Nevada 2,Mark_Amodei,Q23944
+Steven Horsford,House,Nevada 4,Steven_Horsford,Q3514907
+Chris Pappas,House,New Hampshire 1,Chris_Pappas_(American_politician),Q5107684
+Maggie Goodlander,House,New Hampshire 2,Maggie_Goodlander,Q126718734
+Donald Norcross,House,New Jersey 1,Donald_Norcross,Q5294942
+Jeff Van Drew,House,New Jersey 2,Jeff_Van_Drew,Q6175202
+Herb Conaway,House,New Jersey 3,Herb_Conaway,Q14596151
+Chris Smith,House,New Jersey 4,Chris_Smith_(New_Jersey_politician),Q981167
+Josh Gottheimer,House,New Jersey 5,Josh_Gottheimer,Q6288908
+Frank Pallone,House,New Jersey 6,Frank_Pallone,Q965289
+Thomas Kean Jr.,House,New Jersey 7,Thomas_Kean_Jr.,Q7791445
+Rob Menendez,House,New Jersey 8,Rob_Menendez,Q115137457
+Nellie Pou,House,New Jersey 9,Nellie_Pou,Q6990132
+LaMonica McIver,House,New Jersey 10,LaMonica_McIver,Q130323710
+Bonnie Watson Coleman,House,New Jersey 12,Bonnie_Watson_Coleman,Q4942457
+Melanie Stansbury,House,New Mexico 1,Melanie_Stansbury,Q96184996
+Gabe Vasquez,House,New Mexico 2,Gabe_Vasquez,Q115155647
+Nick LaLota,House,New York 1,Nick_LaLota,Q115168182
+Andrew Garbarino,House,New York 2,Andrew_Garbarino,Q21257859
+Tom Suozzi,House,New York 3,Tom_Suozzi,Q7794276
+Laura Gillen,House,New York 4,Laura_Gillen,Q131105202
+Gregory Meeks,House,New York 5,Gregory_Meeks,Q1545391
+Grace Meng,House,New York 6,Grace_Meng,Q5591303
+Yvette Clarke,House,New York 9,Yvette_Clarke,Q461679
+Dan Goldman,House,New York 10,Dan_Goldman,Q74849175
+Nicole Malliotakis,House,New York 11,Nicole_Malliotakis,Q7030112
+Jerry Nadler,House,New York 12,Jerry_Nadler,Q505598
+Adriano Espaillat,House,New York 13,Adriano_Espaillat,Q4685569
+Alexandria Ocasio-Cortez,House,New York 14,Alexandria_Ocasio-Cortez,Q55223040
+Ritchie Torres,House,New York 15,Ritchie_Torres,Q16205227
+George Latimer,House,New York 16,George_Latimer_(New_York_politician),Q5544169
+Mike Lawler,House,New York 17,Mike_Lawler,Q105179052
+Pat Ryan,House,New York 18,Pat_Ryan_(politician),Q113587887
+Josh Riley,House,New York 19,Josh_Riley,Q113988129
+Paul Tonko,House,New York 20,Paul_Tonko,Q1373548
+John Mannion,House,New York 22,John_Mannion_(American_politician),Q106089566
+Nick Langworthy,House,New York 23,Nick_Langworthy,Q55356856
+Claudia Tenney,House,New York 24,Claudia_Tenney,Q5129263
+Joseph Morelle,House,New York 25,Joseph_Morelle,Q6285623
+Tim Kennedy,House,New York 26,Tim_Kennedy_(politician),Q7807373
+Don Davis,House,North Carolina 1,Don_Davis_(North_Carolina_politician),Q5294403
+Greg Murphy,House,North Carolina 3,Greg_Murphy_(politician),Q23074266
+Valerie Foushee,House,North Carolina 4,Valerie_Foushee,Q16729064
+Virginia Foxx,House,North Carolina 5,Virginia_Foxx,Q458453
+Addison McDowell,House,North Carolina 6,Addison_McDowell,Q130979819
+David Rouzer,House,North Carolina 7,David_Rouzer,Q5239255
+Mark Harris,House,North Carolina 8,Mark_Harris_(North_Carolina_politician),Q55622212
+Pat Harrigan,House,North Carolina 10,Pat_Harrigan,Q131179069
+Chuck Edwards,House,North Carolina 11,Chuck_Edwards,Q55065043
+Alma Adams,House,North Carolina 12,Alma_Adams,Q4733597
+Brad Knott,House,North Carolina 13,Brad_Knott,Q130979816
+Tim Moore,House,North Carolina 14,Tim_Moore_(North_Carolina_politician),Q7804002
+Julie Fedorchak,House,North Dakota at-large,Julie_Fedorchak,Q37824664
+Greg Landsman,House,Ohio 1,Greg_Landsman,Q115180677
+David Taylor,House,Ohio 2,David_Taylor_(Ohio_politician),Q131123679
+Joyce Beatty,House,Ohio 3,Joyce_Beatty,Q976417
+Jim Jordan,House,Ohio 4,Jim_Jordan,Q186215
+Bob Latta,House,Ohio 5,Bob_Latta,Q888061
+Michael Rulli,House,Ohio 6,Michael_Rulli,Q63170062
+Max Miller,House,Ohio 7,Max_Miller_(politician),Q106522145
+Warren Davidson,House,Ohio 8,Warren_Davidson,Q24458117
+Marcy Kaptur,House,Ohio 9,Marcy_Kaptur,Q436537
+Mike Turner,House,Ohio 10,Mike_Turner,Q505722
+Shontel Brown,House,Ohio 11,Shontel_Brown,Q107863952
+Troy Balderson,House,Ohio 12,Troy_Balderson,Q16194422
+Emilia Sykes,House,Ohio 13,Emilia_Sykes,Q18637943
+David Joyce,House,Ohio 14,David_Joyce_(politician),Q976778
+Mike Carey,House,Ohio 15,Mike_Carey_(politician),Q108010312
+Josh Brecheen,House,Oklahoma 2,Josh_Brecheen,Q6288704
+Frank Lucas,House,Oklahoma 3,Frank_Lucas_(Oklahoma_politician),Q246049
+Tom Cole,House,Oklahoma 4,Tom_Cole,Q173839
+Stephanie Bice,House,Oklahoma 5,Stephanie_Bice,Q60190894
+Suzanne Bonamici,House,Oregon 1,Suzanne_Bonamici,Q45946
+Cliff Bentz,House,Oregon 2,Cliff_Bentz,Q5132536
+Maxine Dexter,House,Oregon 3,Maxine_Dexter,Q96777172
+Val Hoyle,House,Oregon 4,Val_Hoyle,Q7909103
+Janelle Bynum,House,Oregon 5,Janelle_Bynum,Q28507879
+Andrea Salinas,House,Oregon 6,Andrea_Salinas,Q39791512
+Brian Fitzpatrick,House,Pennsylvania 1,Brian_Fitzpatrick_(American_politician),Q27831059
+Brendan Boyle,House,Pennsylvania 2,Brendan_Boyle,Q4960876
+Dwight Evans,House,Pennsylvania 3,Dwight_Evans_(politician),Q5318148
+Madeleine Dean,House,Pennsylvania 4,Madeleine_Dean,Q6726900
+Mary Gay Scanlon,House,Pennsylvania 5,Mary_Gay_Scanlon,Q54611716
+Chrissy Houlahan,House,Pennsylvania 6,Chrissy_Houlahan,Q56274180
+Ryan Mackenzie,House,Pennsylvania 7,Ryan_Mackenzie,Q7384273
+Rob Bresnahan,House,Pennsylvania 8,Rob_Bresnahan,Q130963821
+Dan Meuser,House,Pennsylvania 9,Dan_Meuser,Q5214012
+Scott Perry,House,Pennsylvania 10,Scott_Perry,Q7437040
+Lloyd Smucker,House,Pennsylvania 11,Lloyd_Smucker,Q6662742
+Summer Lee,House,Pennsylvania 12,Summer_Lee,Q56222614
+John Joyce,House,Pennsylvania 13,John_Joyce_(American_politician),Q60428839
+Glenn Thompson,House,Pennsylvania 15,Glenn_Thompson_(politician),Q1531120
+Mike Kelly,House,Pennsylvania 16,Mike_Kelly_(Pennsylvania_politician),Q1431761
+Chris Deluzio,House,Pennsylvania 17,Chris_Deluzio,Q115181700
+Gabe Amo,House,Rhode Island 1,Gabe_Amo,Q118901875
+Seth Magaziner,House,Rhode Island 2,Seth_Magaziner,Q16222460
+Nancy Mace,House,South Carolina 1,Nancy_Mace,Q6962831
+Sheri Biggs,House,South Carolina 3,Sheri_Biggs,Q130979821
+Ralph Norman,House,South Carolina 5,Ralph_Norman,Q7287914
+Jim Clyburn,House,South Carolina 6,Jim_Clyburn,Q1289889
+Dusty Johnson,House,South Dakota at-large,Dusty_Johnson,Q30015838
+Diana Harshbarger,House,Tennessee 1,Diana_Harshbarger,Q101197341
+Tim Burchett,House,Tennessee 2,Tim_Burchett,Q7803244
+Chuck Fleischmann,House,Tennessee 3,Chuck_Fleischmann,Q521959
+Scott DesJarlais,House,Tennessee 4,Scott_DesJarlais,Q2260839
+Andy Ogles,House,Tennessee 5,Andy_Ogles,Q111623114
+John Rose,House,Tennessee 6,John_Rose_(Tennessee_politician),Q33044040
+Matt Van Epps,House,Tennessee 7,Matt_Van_Epps,Q136749822
+David Kustoff,House,Tennessee 8,David_Kustoff,Q26923148
+Steve Cohen,House,Tennessee 9,Steve_Cohen_(politician),Q512330
+Nathaniel Moran,House,Texas 1,Nathaniel_Moran,Q115137468
+Dan Crenshaw,House,Texas 2,Dan_Crenshaw,Q58301995
+Keith Self,House,Texas 3,Keith_Self,Q115137462
+Pat Fallon,House,Texas 4,Pat_Fallon,Q16196923
+Lance Gooden,House,Texas 5,Lance_Gooden,Q6483406
+Jake Ellzey,House,Texas 6,Jake_Ellzey,Q105061782
+Lizzie Fletcher,House,Texas 7,Lizzie_Fletcher,Q58324313
+Morgan Luttrell,House,Texas 8,Morgan_Luttrell,Q115137460
+Al Green,House,Texas 9,Al_Green_(politician),Q749039
+Michael McCaul,House,Texas 10,Michael_McCaul,Q539509
+August Pfluger,House,Texas 11,August_Pfluger,Q101196462
+Craig Goldman,House,Texas 12,Craig_Goldman,Q16199453
+Ronny Jackson,House,Texas 13,Ronny_Jackson,Q47270118
+Randy Weber,House,Texas 14,Randy_Weber,Q4014569
+Monica De La Cruz,House,Texas 15,Monica_De_La_Cruz,Q115496109
+Veronica Escobar,House,Texas 16,Veronica_Escobar,Q52274267
+Pete Sessions,House,Texas 17,Pete_Sessions,Q437852
+Christian Menefee,House,Texas 18,Christian_Menefee,Q114397549
+Jodey Arrington,House,Texas 19,Jodey_Arrington,Q6207815
+Joaquin Castro,House,Texas 20,Joaquin_Castro,Q1167934
+Chip Roy,House,Texas 21,Chip_Roy,Q58333615
+Troy Nehls,House,Texas 22,Troy_Nehls,Q96741441
+Tony Gonzales,House,Texas 23,Tony_Gonzales,Q104648170
+Beth Van Duyne,House,Texas 24,Beth_Van_Duyne,Q66309702
+Roger Williams,House,Texas 25,Roger_Williams_(Texas_politician),Q4014560
+Brandon Gill,House,Texas 26,Brandon_Gill,Q124753679
+Michael Cloud,House,Texas 27,Michael_Cloud,Q55313952
+Henry Cuellar,House,Texas 28,Henry_Cuellar,Q539562
+Sylvia Garcia,House,Texas 29,Sylvia_Garcia,Q13562489
+Jasmine Crockett,House,Texas 30,Jasmine_Crockett,Q101428652
+John Carter,House,Texas 31,John_Carter_(Texas_politician),Q369814
+Julie Johnson,House,Texas 32,Julie_Johnson_(politician),Q64753063
+Marc Veasey,House,Texas 33,Marc_Veasey,Q4068811
+Vicente Gonzalez,House,Texas 34,Vicente_Gonzalez_(American_politician),Q27924921
+Greg Casar,House,Texas 35,Greg_Casar,Q104148369
+Brian Babin,House,Texas 36,Brian_Babin,Q16979824
+Lloyd Doggett,House,Texas 37,Lloyd_Doggett,Q363817
+Wesley Hunt,House,Texas 38,Wesley_Hunt,Q110434665
+Celeste Maloy,House,Utah 2,Celeste_Maloy,Q119578731
+Burgess Owens,House,Utah 4,Burgess_Owens,Q4998602
+Becca Balint,House,Vermont at-large,Becca_Balint,Q28137193
+Rob Wittman,House,Virginia 1,Rob_Wittman,Q541251
+Jen Kiggans,House,Virginia 2,Jen_Kiggans,Q83119566
+Bobby Scott,House,Virginia 3,Bobby_Scott_(politician),Q888668
+Jennifer McClellan,House,Virginia 4,Jennifer_McClellan,Q6178602
+John McGuire,House,Virginia 5,John_McGuire_(Virginia_politician),Q47545631
+Ben Cline,House,Virginia 6,Ben_Cline,Q4885439
+Eugene Vindman,House,Virginia 7,Eugene_Vindman,Q112610369
+Don Beyer,House,Virginia 8,Don_Beyer,Q3036086
+Morgan Griffith,House,Virginia 9,Morgan_Griffith,Q1684857
+Suhas Subramanyam,House,Virginia 10,Suhas_Subramanyam,Q83250082
+James Walkinshaw,House,Virginia 11,James_Walkinshaw,Q135132001
+Rick Larsen,House,Washington 2,Rick_Larsen,Q503529
+Marie Gluesenkamp Perez,House,Washington 3,Marie_Gluesenkamp_Perez,Q113686944
+Dan Newhouse,House,Washington 4,Dan_Newhouse,Q16733285
+Michael Baumgartner,House,Washington 5,Michael_Baumgartner,Q6828508
+Emily Randall,House,Washington 6,Emily_Randall,Q60473885
+Pramila Jayapal,House,Washington 7,Pramila_Jayapal,Q18978140
+Kim Schrier,House,Washington 8,Kim_Schrier,Q58333616
+Adam Smith,House,Washington 9,Adam_Smith_(Washington_politician),Q350916
+Marilyn Strickland,House,Washington 10,Marilyn_Strickland,Q1898180
+Carol Miller,House,West Virginia 1,Carol_Miller_(politician),Q16145531
+Bryan Steil,House,Wisconsin 1,Bryan_Steil,Q58494431
+Mark Pocan,House,Wisconsin 2,Mark_Pocan,Q1900355
+Derrick Van Orden,House,Wisconsin 3,Derrick_Van_Orden,Q115155627
+Gwen Moore,House,Wisconsin 4,Gwen_Moore,Q461698
+Glenn Grothman,House,Wisconsin 6,Glenn_Grothman,Q5568836
+Tom Tiffany,House,Wisconsin 7,Tom_Tiffany,Q7817838
+Tony Wied,House,Wisconsin 8,Tony_Wied,Q131033476
+Harriet Hageman,House,Wyoming at-large,Harriet_Hageman,Q110815967
+Amata Coleman Radewagen,House,American Samoa at-large,Amata_Coleman_Radewagen,Q18684027
+Eleanor Holmes Norton,House,District of Columbia at-large,Eleanor_Holmes_Norton,Q461649
+James Moylan,House,Guam at-large,James_Moylan,Q114108969
+Kimberlyn King-Hinds,House,Northern Mariana Islands at-large,Kimberlyn_King-Hinds,Q130942218
+Stacey Plaskett,House,United States Virgin Islands at-large,Stacey_Plaskett,Q18739104
+Republican Party,Senate,Republican Party,Republican_Party_(United_States),Q29468
+Democratic Party,Senate,Democratic Party,Democratic_Party_(United_States),Q29552
+Independent,Senate,Independent,Independent_politician,Q327591
+JD Vance,Senate,Republican,JD_Vance,Q28935729
+Chuck Grassley,Senate,Republican,Chuck_Grassley,Q529294
+SD,Senate,John Thune,List_of_United_States_senators_from_South_Dakota,Q499049
+WY,Senate,John Barrasso,List_of_United_States_senators_from_Wyoming,Q1233838
+AR,Senate,Tom Cotton,List_of_United_States_senators_from_Arkansas,Q1465908
+WV,Senate,Shelley Moore Capito,List_of_United_States_senators_from_West_Virginia,Q1851332
+OK,Senate,James Lankford,List_of_United_States_senators_from_Oklahoma,Q498956
+SC,Senate,Tim Scott,List_of_United_States_senators_from_South_Carolina,Q1283193
+FL,Senate,Rick Scott,List_of_United_States_senators_from_Florida,Q497112
+ID,Senate,Mike Crapo,List_of_United_States_senators_from_Idaho,Q1466648
+NY,Senate,Chuck Schumer,List_of_United_States_senators_from_New_York,Q500594
+IL,Senate,Dick Durbin,List_of_United_States_senators_from_Illinois,Q1469461
+MN,Senate,Amy Klobuchar,List_of_United_States_senators_from_Minnesota,Q1468656
+NJ,Senate,Cory Booker,List_of_United_States_senators_from_New_Jersey,Q622529
+VA,Senate,Mark Warner,List_of_United_States_senators_from_Virginia,Q1772739
+MA,Senate,MA,List_of_United_States_senators_from_Massachusetts,Q1468380
+VT,Senate,Bernie Sanders,List_of_United_States_senators_from_Vermont,Q1851325
+WI,Senate,Tammy Baldwin,List_of_United_States_senators_from_Wisconsin,Q622531
+NY,Senate,Kirsten Gillibrand,List_of_United_States_senators_from_New_York,Q500594
+NV,Senate,Catherine Cortez Masto,List_of_United_States_senators_from_Nevada,Q1851304
+CT,Senate,Chris Murphy,List_of_United_States_senators_from_Connecticut,Q1468583
+HI,Senate,HI,List_of_United_States_senators_from_Hawaii,Q62604
+HI,Senate,Brian Schatz,List_of_United_States_senators_from_Hawaii,Q62604
+WA,Senate,Patty Murray,List_of_United_States_senators_from_Washington,Q1851326
+Tommy Tuberville,Senate,,Tommy_Tuberville,Q7819948
+Katie Britt,Senate,Katie Britt,Katie_Britt,Q111285444
+Lisa Murkowski,Senate,,Lisa_Murkowski,Q22360
+Dan Sullivan,Senate,Dan Sullivan,Dan_Sullivan_(U.S._senator),Q5218668
+Mark Kelly,Senate,,Mark_Kelly,Q357510
+Ruben Gallego,Senate,Ruben Gallego,Ruben_Gallego,Q16218474
+John Boozman,Senate,,John_Boozman,Q1344707
+Tom Cotton,Senate,Tom Cotton,Tom_Cotton,Q3090307
+Alex Padilla,Senate,,Alex_Padilla,Q4717593
+Adam Schiff,Senate,Adam Schiff,Adam_Schiff,Q350843
+Michael Bennet,Senate,,Michael_Bennet,Q554792
+John Hickenlooper,Senate,John Hickenlooper,John_Hickenlooper,Q430518
+Richard Blumenthal,Senate,,Richard_Blumenthal,Q2023708
+Chris Murphy,Senate,Chris Murphy,Chris_Murphy,Q1077594
+Chris Coons,Senate,,Chris_Coons,Q923242
+Lisa Blunt Rochester,Senate,Lisa Blunt Rochester,Lisa_Blunt_Rochester,Q26899141
+Rick Scott,Senate,,Rick_Scott,Q439729
+Ashley Moody,Senate,Ashley Moody,Ashley_Moody,Q58333626
+Jon Ossoff,Senate,,Jon_Ossoff,Q28839536
+Raphael Warnock,Senate,Raphael Warnock,Raphael_Warnock,Q84146599
+Brian Schatz,Senate,,Brian_Schatz,Q1827902
+Mazie Hirono,Senate,Mazie Hirono,Mazie_Hirono,Q16476
+Mike Crapo,Senate,,Mike_Crapo,Q734319
+Jim Risch,Senate,Jim Risch,Jim_Risch,Q721871
+Dick Durbin,Senate,,Dick_Durbin,Q434804
+Tammy Duckworth,Senate,Tammy Duckworth,Tammy_Duckworth,Q3036410
+Todd Young,Senate,,Todd_Young,Q25483
+Jim Banks,Senate,Jim Banks,Jim_Banks,Q16146788
+Chuck Grassley,Senate,,Chuck_Grassley,Q529294
+Joni Ernst,Senate,Joni Ernst,Joni_Ernst,Q13475242
+Jerry Moran,Senate,,Jerry_Moran,Q1365787
+Roger Marshall,Senate,Roger Marshall,Roger_Marshall,Q27923290
+Mitch McConnell,Senate,,Mitch_McConnell,Q355522
+Rand Paul,Senate,Rand Paul,Rand_Paul,Q463557
+Bill Cassidy,Senate,,Bill_Cassidy,Q861999
+John Kennedy,Senate,John Kennedy,John_Kennedy_(Louisiana_politician),Q6250211
+Susan Collins,Senate,,Susan_Collins,Q22279
+Angus King,Senate,Angus King,Angus_King,Q544464
+Chris Van Hollen,Senate,,Chris_Van_Hollen,Q1077819
+Angela Alsobrooks,Senate,Angela Alsobrooks,Angela_Alsobrooks,Q58755148
+Elizabeth Warren,Senate,,Elizabeth_Warren,Q434706
+Ed Markey,Senate,Ed Markey,Ed_Markey,Q1282411
+Gary Peters,Senate,,Gary_Peters,Q1494930
+Elissa Slotkin,Senate,Elissa Slotkin,Elissa_Slotkin,Q30323721
+Amy Klobuchar,Senate,,Amy_Klobuchar,Q22237
+Tina Smith,Senate,Tina Smith,Tina_Smith,Q18631509
+Roger Wicker,Senate,,Roger_Wicker,Q390491
+Cindy Hyde-Smith,Senate,Cindy Hyde-Smith,Cindy_Hyde-Smith,Q5120540
+Josh Hawley,Senate,,Josh_Hawley,Q23020745
+Eric Schmitt,Senate,Eric Schmitt,Eric_Schmitt,Q5387455
+Steve Daines,Senate,,Steve_Daines,Q3200900
+Tim Sheehy,Senate,Tim Sheehy,Tim_Sheehy,Q124433916
+Deb Fischer,Senate,,Deb_Fischer,Q2580649
+Pete Ricketts,Senate,Pete Ricketts,Pete_Ricketts,Q6106781
+Catherine Cortez Masto,Senate,,Catherine_Cortez_Masto,Q5052604
+Jacky Rosen,Senate,Jacky Rosen,Jacky_Rosen,Q27825033
+Jeanne Shaheen,Senate,,Jeanne_Shaheen,Q270316
+Maggie Hassan,Senate,Maggie Hassan,Maggie_Hassan,Q24053
+Cory Booker,Senate,,Cory_Booker,Q1135767
+Martin Heinrich,Senate,,Martin_Heinrich,Q565374
+Chuck Schumer,Senate,,Chuck_Schumer,Q380900
+Kirsten Gillibrand,Senate,Kirsten Gillibrand,Kirsten_Gillibrand,Q22222
+Thom Tillis,Senate,,Thom_Tillis,Q7786750
+Ted Budd,Senate,Ted Budd,Ted_Budd,Q27733792
+John Hoeven,Senate,,John_Hoeven,Q374762
+Kevin Cramer,Senate,Kevin Cramer,Kevin_Cramer,Q3957020
+Bernie Moreno,Senate,,Bernie_Moreno,Q124858476
+Jon Husted,Senate,Jon Husted,Jon_Husted,Q6270269
+James Lankford,Senate,,James_Lankford,Q45940
+Markwayne Mullin,Senate,Markwayne Mullin,Markwayne_Mullin,Q3448772
+Ron Wyden,Senate,,Ron_Wyden,Q529344
+Jeff Merkley,Senate,Jeff Merkley,Jeff_Merkley,Q1368405
+John Fetterman,Senate,,John_Fetterman,Q3181500
+Dave McCormick,Senate,Dave McCormick,Dave_McCormick,Q5234544
+Jack Reed,Senate,,Jack_Reed_(Rhode_Island_politician),Q528979
+Sheldon Whitehouse,Senate,Sheldon Whitehouse,Sheldon_Whitehouse,Q652066
+Lindsey Graham,Senate,,Lindsey_Graham,Q22212
+Tim Scott,Senate,Tim Scott,Tim_Scott,Q561315
+John Thune,Senate,,John_Thune,Q462981
+Mike Rounds,Senate,Mike Rounds,Mike_Rounds,Q722503
+Marsha Blackburn,Senate,,Marsha_Blackburn,Q458971
+Bill Hagerty,Senate,Bill Hagerty,Bill_Hagerty,Q27734214
+John Cornyn,Senate,,John_Cornyn,Q719568
+Ted Cruz,Senate,Ted Cruz,Ted_Cruz,Q2036942
+Mike Lee,Senate,,Mike_Lee,Q627098
+John Curtis,Senate,John Curtis,John_Curtis,Q6253810
+Bernie Sanders,Senate,,Bernie_Sanders,Q359442
+Peter Welch,Senate,Peter Welch,Peter_Welch,Q1112656
+Mark Warner,Senate,,Mark_Warner,Q453893
+Tim Kaine,Senate,Tim Kaine,Tim_Kaine,Q359888
+Patty Murray,Senate,,Patty_Murray,Q258825
+Maria Cantwell,Senate,Maria Cantwell,Maria_Cantwell,Q22250
+Shelley Moore Capito,Senate,,Shelley_Moore_Capito,Q459618
+Jim Justice,Senate,Jim Justice,Jim_Justice,Q20684288
+Ron Johnson,Senate,,Ron_Johnson,Q970272
+Tammy Baldwin,Senate,Tammy Baldwin,Tammy_Baldwin,Q40628
+John Barrasso,Senate,,John_Barrasso,Q720521
+Cynthia Lummis,Senate,Cynthia Lummis,Cynthia_Lummis,Q456064

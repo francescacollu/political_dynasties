@@ -1,0 +1,29 @@
+A political dynasty = at least two close relatives (parent/child/sibling/spouse) elected to public office at state or federal level.
+
+Data Source
+- Wikidata (SparQL)
+- https://bioguide.congress.gov/ (NLP)
+- https://www.opensecrets.org/
+
+Sources
+- https://en.wikipedia.org/wiki/Political_families_of_the_United_States
+- https://www.nber.org/system/files/working_papers/w13122/w13122.pdf
+- https://en.wikipedia.org/wiki/List_of_current_United_States_representatives
+- https://en.wikipedia.org/wiki/List_of_current_United_States_senators
+
+
+Workflow:
+1. Get member of Congress (House + Senate) list - current administration, 119th US Congress
+2. For each member pull Wikidata entity
+3. Extract family relations
+4. Check if those relatives also have political office
+5. Graph network of family ties
+6. Count dynasties
+7. Measure generational depth
+
+
+Risks/Pitfalls: 
+- Name disambiguation (John Smith problem)
+- Incomplete family data
+- Adoption / marriage name changes
+- False positives (same surname ≠ related)
